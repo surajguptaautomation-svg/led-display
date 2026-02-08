@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ledvibe - Custom LED Display Solutions</title>
+    <meta name="description" content="Premium manufacturer of custom LED display systems for industrial and commercial applications. Engineering excellence in production monitoring and real-time visibility.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <!-- EmailJS Library for Email Functionality -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo-wrapper">
+                <div class="logo">
+                    <div class="logo-grid">
+                        <span class="led-dot active"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot active"></span>
+                        <span class="led-dot"></span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">ledvibe</span>
+                        <span class="brand-suffix"></span>
+                    </div>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#markets" class="nav-link">Markets</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="cta-button" onclick="openQuoteModal()">Request Quote</button>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="grid-overlay"></div>
+            <div class="led-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Commercial Display Engineering</span>
+            </div>
+            <h1 class="hero-title">
+                Custom LED Display Systems for 
+                <span class="highlight-text">Commercial & Industrial</span> Applications
+            </h1>
+            <p class="hero-subtitle">
+                We design, manufacture, and install reliable LED display systems tailored for commercial and industrial communication and real-time operational visibility.
+            </p>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary">Explore Products</a>
+                <button class="btn btn-secondary" onclick="openQuoteModal()">Request Quote</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Installations</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Solutions</span>
+                <h2 class="section-title">Engineered Display Systems for Every Application</h2>
+                <p class="section-description">Comprehensive LED display solutions designed to enhance operational efficiency, safety compliance, and real-time communication across industrial environments.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-aos="fade-up" data-delay="0">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Industrial LED Displays</h3>
+                    <p class="solution-description">Heavy-duty LED displays engineered for harsh industrial environments with IP65 protection, wide temperature tolerance, and ruggedized construction.</p>
+                    <ul class="solution-benefits">
+                        <li>High brightness visibility (>5000 nits)</li>
+                        <li>Temperature resistant (-20°C to +70°C)</li>
+                        <li>EMI/EMC compliant for industrial zones</li>
+                        <li>Modular architecture for easy maintenance</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card" data-aos="fade-up" data-delay="100">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Production Monitoring Boards</h3>
+                    <p class="solution-description">Real-time production visualization systems with PLC/SCADA integration for live KPI tracking, OEE monitoring, and production target displays.</p>
+                    <ul class="solution-benefits">
+                        <li>Multi-protocol connectivity (Modbus, OPC-UA)</li>
+                        <li>Customizable dashboard layouts</li>
+                        <li>Automated shift reports and alerts</li>
+                        <li>Historical data trending capabilities</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card" data-aos="fade-up" data-delay="200">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Safety Display Systems</h3>
+                    <p class="solution-description">Critical safety message displays with priority signaling, emergency alerts, and compliance-grade visibility for workplace safety enhancement.</p>
+                    <ul class="solution-benefits">
+                        <li>Emergency override protocols</li>
+                        <li>Multi-language support capability</li>
+                        <li>Hazard zone compliant (ATEX/IECEx)</li>
+                        <li>Redundant power backup systems</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card" data-aos="fade-up" data-delay="300">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Wireless LED Displays</h3>
+                    <p class="solution-description">Cable-free LED display solutions with secure wireless connectivity, perfect for retrofits, mobile applications, and distributed installations.</p>
+                    <ul class="solution-benefits">
+                        <li>4G/5G and WiFi connectivity options</li>
+                        <li>Encrypted data transmission (AES-256)</li>
+                        <li>Remote configuration and updates</li>
+                        <li>Battery backup for continuous operation</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card" data-aos="fade-up" data-delay="400">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Andon Systems</h3>
+                    <p class="solution-description">Lean manufacturing visual management with automated call systems, production line status indicators, and operator assistance signaling.</p>
+                    <ul class="solution-benefits">
+                        <li>Push-button and automated triggering</li>
+                        <li>Escalation timer management</li>
+                        <li>Integration with MES/ERP systems</li>
+                        <li>Audio-visual alert combinations</li>
+                    </ul>
+                </div>
+
+                <div class="solution-card" data-aos="fade-up" data-delay="500">
+                    <div class="solution-icon">
+                        <div class="icon-led-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <h3 class="solution-title">Custom Engineering</h3>
+                    <p class="solution-description">Bespoke LED display solutions designed to your exact specifications with full engineering support from concept to commissioning.</p>
+                    <ul class="solution-benefits">
+                        <li>3D CAD design and simulation</li>
+                        <li>Prototype development and testing</li>
+                        <li>On-site engineering consultation</li>
+                        <li>Lifetime technical support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Product Catalogue</span>
+                <h2 class="section-title">Industrial-Grade LED Display Products</h2>
+                <p class="section-description">Precision-engineered displays built for reliability, longevity, and performance in demanding environments.</p>
+            </div>
+
+            <!-- Display Configuration Section -->
+            <div class="display-config-section">
+                <div class="config-header">
+                    <h3>Preview Your Display</h3>
+                    <p>Customize your LED display with multiple options</p>
+                </div>
+                <div class="config-wrapper">
+                    <!-- Controls Panel -->
+                    <div class="config-controls">
+                        <div class="controls-column">
+                            <div class="config-input">
+                                <label for="previewShopName">Your Shop Name</label>
+                                <input type="text" id="previewShopName" placeholder="e.g., ABC Retail Store" maxlength="30">
+                            </div>
+                            <div class="config-input">
+                                <label for="previewProductName">Line 1 - Product / Message</label>
+                                <input type="text" id="previewProductName" placeholder="e.g., Summer Sale" maxlength="40">
+                            </div>
+                            <div class="config-input">
+                                <label for="previewLine2">Line 2 - Additional Text</label>
+                                <input type="text" id="previewLine2" placeholder="e.g., 50% OFF" maxlength="40">
+                            </div>
+                            <div class="config-input">
+                                <label for="previewLine3">Line 3 - Additional Text</label>
+                                <input type="text" id="previewLine3" placeholder="(Optional)" maxlength="40">
+                            </div>
+                        </div>
+
+                        <div class="controls-column">
+                            <div class="config-input">
+                                <label for="textAnimation">Text Animation (80+)</label>
+                                <select id="textAnimation">
+                                    <option value="none">No Scrolling (Static)</option>
+                                    <optgroup label="--- Scrolling (4) ---">
+                                        <option value="scroll-left">Scroll Left</option>
+                                        <option value="scroll-right">Scroll Right</option>
+                                        <option value="scroll-fast">Scroll Left (Fast)</option>
+                                        <option value="scroll-slow">Scroll Left (Slow)</option>
+                                    </optgroup>
+                                    <optgroup label="--- Bouncing & Movement (7) ---">
+                                        <option value="bounce">Bounce In/Out</option>
+                                        <option value="bounce-fast">Bounce In/Out (Fast)</option>
+                                        <option value="slide-in">Slide In from Left</option>
+                                        <option value="slide-out">Slide Out to Right</option>
+                                        <option value="updown">Move Up/Down</option>
+                                        <option value="side-to-side">Side to Side</option>
+                                        <option value="elastic">Elastic Bounce</option>
+                                    </optgroup>
+                                    <optgroup label="--- Fading & Opacity (6) ---">
+                                        <option value="fade">Fade In/Out</option>
+                                        <option value="fade-slow">Fade In/Out (Slow)</option>
+                                        <option value="flash">Flash Effect</option>
+                                        <option value="pulse">Pulse Effect</option>
+                                        <option value="dim-bright">Dim to Bright</option>
+                                        <option value="strobe">Strobe (Fast Flash)</option>
+                                    </optgroup>
+                                    <optgroup label="--- Wave & Ripple (4) ---">
+                                        <option value="wave">Wave Effect</option>
+                                        <option value="ripple">Ripple Effect</option>
+                                        <option value="wiggle">Wiggle/Jitter</option>
+                                        <option value="shake">Shake Effect</option>
+                                    </optgroup>
+                                    <optgroup label="--- Rotation & Scale (5) ---">
+                                        <option value="rotate">Rotate (Spin)</option>
+                                        <option value="zoom-in-out">Zoom In/Out</option>
+                                        <option value="scale-pulse">Scale Pulse</option>
+                                        <option value="flip">Flip Effect</option>
+                                        <option value="skew">Skew Transformation</option>
+                                    </optgroup>
+                                    <optgroup label="--- Rainbow Effects (12) ---">
+                                        <option value="rainbow">Rainbow Color Shift</option>
+                                        <option value="rainbow-fast">Rainbow Fast</option>
+                                        <option value="rainbow-slow">Rainbow Slow</option>
+                                        <option value="rainbow-pulse">Rainbow Pulse</option>
+                                        <option value="rainbow-wave">Rainbow Wave</option>
+                                        <option value="rainbow-neon">Rainbow Neon</option>
+                                        <option value="rainbow-electric">Rainbow Lightning</option>
+                                        <option value="rainbow-fire">Rainbow Heat Wave</option>
+                                        <option value="rainbow-plasma">Rainbow Plasma</option>
+                                        <option value="rainbow-strobe">Rainbow Strobe</option>
+                                        <option value="rainbow-glow">Rainbow Glow</option>
+                                        <option value="rainbow-matrix">Rainbow Matrix</option>
+                                    </optgroup>
+                                    <optgroup label="--- LED/Neon Effects (8) ---">
+                                        <option value="neon-glow">Neon Glow Pulse</option>
+                                        <option value="neon-flicker">Neon Flicker</option>
+                                        <option value="neon-strobe">Neon Strobe</option>
+                                        <option value="neon-chase">Neon Chase</option>
+                                        <option value="led-flicker">LED Flicker</option>
+                                        <option value="led-pulse">LED Pulse</option>
+                                        <option value="led-blink">LED Blink</option>
+                                        <option value="led-breathe">LED Breathe</option>
+                                    </optgroup>
+                                    <optgroup label="--- Digital/Tech Effects (8) ---">
+                                        <option value="matrix">Matrix Rain</option>
+                                        <option value="typewriter">Typewriter Effect</option>
+                                        <option value="glitch">Glitch Effect</option>
+                                        <option value="glitch-intense">Glitch Intense</option>
+                                        <option value="circuit">Circuit Path</option>
+                                        <option value="digital-flip">Digital Flip</option>
+                                        <option value="scan-lines">Scan Lines</option>
+                                        <option value="pixelate">Pixelate Effect</option>
+                                    </optgroup>
+                                    <optgroup label="--- Spotlight & Light (6) ---">
+                                        <option value="spotlight">Spotlight Follow</option>
+                                        <option value="spotlight-fast">Spotlight Fast</option>
+                                        <option value="shadow-dance">Shadow Dance</option>
+                                        <option value="laser">Laser Beam</option>
+                                        <option value="moonlight">Moonlight Glow</option>
+                                        <option value="strobe-light">Strobe Light</option>
+                                    </optgroup>
+                                    <optgroup label="--- Retro/Vintage (5) ---">
+                                        <option value="arcade">Arcade Blink</option>
+                                        <option value="old-film">Old Film Flicker</option>
+                                        <option value="vhs-glitch">VHS Glitch</option>
+                                        <option value="crt-scan">CRT Scan</option>
+                                        <option value="vintage-flash">Vintage Flash</option>
+                                    </optgroup>
+                                    <optgroup label="--- Natural Effects (5) ---">
+                                        <option value="fire">Fire/Lava</option>
+                                        <option value="lightning">Lightning Strike</option>
+                                        <option value="water">Water Ripple</option>
+                                        <option value="wind">Wind Gust</option>
+                                        <option value="sparkle">Sparkle</option>
+                                    </optgroup>
+                                    <optgroup label="--- Advanced Combinations (8) ---">
+                                        <option value="bounce-spin">Bounce + Spin</option>
+                                        <option value="pulse-rotate">Pulse + Rotate</option>
+                                        <option value="flash-zoom">Flash + Zoom</option>
+                                        <option value="fade-scroll">Fade + Scroll</option>
+                                        <option value="rainbow-spin">Rainbow + Spin</option>
+                                        <option value="glitch-flash">Glitch + Flash</option>
+                                        <option value="neon-bounce">Neon + Bounce</option>
+                                        <option value="matrix-pulse">Matrix + Pulse</option>
+                                    </optgroup>
+                                    <optgroup label="--- Circumference/Orbit Animations (10) ---">
+                                        <option value="circumference-clockwise">Orbit - Clockwise</option>
+                                        <option value="circumference-counter">Orbit - Counter-clockwise</option>
+                                        <option value="circumference-spiral">Spiral - Inward</option>
+                                        <option value="circumference-spiral-out">Spiral - Outward</option>
+                                        <option value="circumference-zigzag">Zigzag - Horizontal</option>
+                                        <option value="circumference-figure8">Figure-8 Pattern</option>
+                                        <option value="circumference-bounce-orbit">Bounce Orbit</option>
+                                        <option value="circumference-wave-orbit">Wave Orbit</option>
+                                        <option value="circumference-fast">Fast Orbit</option>
+                                        <option value="circumference-slow">Slow Orbit</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            <div class="config-input">
+                                <label for="shopColor">Shop Name Color</label>
+                                <select id="shopColor">
+                                    <option value="led-green">Green (Default)</option>
+                                    <option value="led-cyan">Cyan</option>
+                                    <option value="led-red">Red</option>
+                                    <option value="led-yellow">Yellow</option>
+                                    <option value="led-magenta">Magenta</option>
+                                    <option value="led-white">White</option>
+                                </select>
+                            </div>
+                            <div class="config-input">
+                                <label for="productColor">Message Color</label>
+                                <select id="productColor">
+                                    <option value="led-cyan">Cyan (Default)</option>
+                                    <option value="led-green">Green</option>
+                                    <option value="led-red">Red</option>
+                                    <option value="led-yellow">Yellow</option>
+                                    <option value="led-magenta">Magenta</option>
+                                    <option value="led-white">White</option>
+                                </select>
+                            </div>
+                            <div class="config-input">
+                                <label for="fontStyle">Font Style</label>
+                                <select id="fontStyle">
+                                    <option value="orbitron">Modern Tech (Orbitron)</option>
+                                    <option value="rajdhani">Clean Modern (Rajdhani)</option>
+                                    <option value="courier">Monospace (Courier)</option>
+                                    <option value="digital">Digital (7-segment)</option>
+                                </select>
+                            </div>
+                            <div class="config-input">
+                                <label for="language">Language</label>
+                                <select id="language">
+                                    <option value="english">English</option>
+                                    <option value="hindi">हिन्दी (Hindi)</option>
+                                    <option value="marathi">मराठी (Marathi)</option>
+                                    <option value="gujarati">ગુજરાતી (Gujarati)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preview Display -->
+                    <div class="config-preview">
+                        <div class="preview-display" id="previewDisplay">
+                            <div class="preview-content">
+                                <p class="preview-shop" id="previewShopText">Your Shop Name</p>
+                                <p class="preview-product" id="previewProductText">Product Message</p>
+                                <p class="preview-line2" id="previewLine2Text"></p>
+                                <p class="preview-line3" id="previewLine3Text"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" data-aos="zoom-in" data-delay="0">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="150" fill="#00ff88" font-size="48" text-anchor="middle" font-family="Orbitron">P10</text>
+                                <circle cx="50" cy="50" r="5" fill="#00ff88"/>
+                                <circle cx="350" cy="50" r="5" fill="#00ff88"/>
+                                <circle cx="50" cy="250" r="5" fill="#00ff88"/>
+                                <circle cx="350" cy="250" r="5" fill="#00ff88"/>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">P10 LED Display Board</h3>
+                        <p class="product-description">High-resolution outdoor LED display with 10mm pixel pitch. Perfect for large-format advertising, public information, and building facades. Weatherproof IP65 rated enclosure with exceptional brightness.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">10mm Pitch</span>
+                            <span class="spec-tag">IP65 Rated</span>
+                            <span class="spec-tag">Outdoor</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('P10 LED Display Board')">Get Quotation</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-delay="100">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="120" fill="#00ff88" font-size="32" text-anchor="middle" font-family="Rajdhani">PRODUCTION</text>
+                                <text x="200" y="160" fill="#00ff88" font-size="56" text-anchor="middle" font-family="Orbitron">87%</text>
+                                <text x="200" y="190" fill="#00ff88" font-size="20" text-anchor="middle" font-family="Rajdhani">TARGET ACHIEVED</text>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Industrial</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Production Status Display</h3>
+                        <p class="product-description">Real-time production monitoring system with PLC connectivity. Displays live OEE metrics, production counts, efficiency rates, and downtime alerts. Fully customizable dashboard layout with multi-shift tracking.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">PLC Ready</span>
+                            <span class="spec-tag">Real-time</span>
+                            <span class="spec-tag">Custom</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('Production Status Display')">Get Quotation</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-delay="200">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="130" fill="#00ff88" font-size="24" text-anchor="middle" font-family="Rajdhani">TOKEN NUMBER</text>
+                                <text x="200" y="190" fill="#00ff88" font-size="72" text-anchor="middle" font-family="Orbitron">A45</text>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Queue System</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Token Display System</h3>
+                        <p class="product-description">Automated queue management display for banks, hospitals, government offices, and service centers. Wireless operation with multi-counter support, voice announcement integration, and mobile app connectivity.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">Wireless</span>
+                            <span class="spec-tag">Multi-Counter</span>
+                            <span class="spec-tag">Voice Alert</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('Token Display System')">Get Quotation</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-delay="300">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="140" fill="#00ff88" font-size="42" text-anchor="middle" font-family="Orbitron">OUTDOOR</text>
+                                <text x="200" y="180" fill="#00ff88" font-size="28" text-anchor="middle" font-family="Rajdhani">HIGH BRIGHTNESS</text>
+                                <circle cx="200" cy="230" r="15" fill="none" stroke="#00ff88" stroke-width="2"/>
+                                <circle cx="200" cy="230" r="8" fill="#00ff88"/>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Weather-Proof</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Outdoor LED Display</h3>
+                        <p class="product-description">Ultra-bright outdoor LED screen engineered for all-weather operation. Superior sunlight readability with 8000+ nits brightness, IP67 waterproof rating, and corrosion-resistant materials for coastal and industrial zones.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">8000 Nits</span>
+                            <span class="spec-tag">IP67</span>
+                            <span class="spec-tag">All-Weather</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('Outdoor LED Display')">Get Quotation</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-delay="400">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="100" fill="#00ff88" font-size="24" text-anchor="middle" font-family="Rajdhani">SHIFT: A</text>
+                                <text x="200" y="140" fill="#00ff88" font-size="24" text-anchor="middle" font-family="Rajdhani">LINE: 3</text>
+                                <text x="200" y="180" fill="#00ff88" font-size="28" text-anchor="middle" font-family="Rajdhani">STATUS:</text>
+                                <text x="200" y="220" fill="#00ff88" font-size="36" text-anchor="middle" font-family="Orbitron">RUNNING</text>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Smart Display</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Industrial Information Board</h3>
+                        <p class="product-description">Multi-purpose industrial communication display for shift information, safety notices, production instructions, and operator guidance. Ethernet/WiFi enabled with cloud-based content management system.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">Cloud CMS</span>
+                            <span class="spec-tag">Multi-Zone</span>
+                            <span class="spec-tag">Scheduled</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('Industrial Information Board')">Get Quotation</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="zoom-in" data-delay="500">
+                    <div class="product-image">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" class="product-svg">
+                                <rect x="20" y="20" width="360" height="260" fill="#1a1a1a" stroke="#00ff88" stroke-width="2"/>
+                                <circle cx="200" cy="150" r="80" fill="none" stroke="#00ff88" stroke-width="3"/>
+                                <circle cx="200" cy="150" r="60" fill="none" stroke="#00ff88" stroke-width="2"/>
+                                <text x="200" y="160" fill="#00ff88" font-size="32" text-anchor="middle" font-family="Orbitron">CUSTOM</text>
+                            </svg>
+                        </div>
+                        <span class="product-badge">Engineered</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Custom LED Solutions</h3>
+                        <p class="product-description">Fully customized LED display systems designed and manufactured to your exact requirements. From concept design through installation and commissioning. Complete engineering documentation and compliance certification provided.</p>
+                        <div class="product-specs">
+                            <span class="spec-tag">Bespoke</span>
+                            <span class="spec-tag">Engineered</span>
+                            <span class="spec-tag">Certified</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="openQuoteModal('Custom LED Solutions')">Get Quotation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Markets Section (Commercial first) -->
+    <section class="industries" id="markets">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Markets We Serve</span>
+                <h2 class="section-title">Trusted Across Commercial & Industrial Sectors</h2>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">01</div>
+                    <h3 class="industry-title">Commercial Buildings</h3>
+                    <p class="industry-description">Corporate lobbies, retail displays, wayfinding systems, queue management, and emergency notification displays for commercial infrastructure.</p>
+                </div>
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">02</div>
+                    <h3 class="industry-title">Manufacturing</h3>
+                    <p class="industry-description">Production monitoring, OEE displays, Andon systems, and quality metrics visualization for automotive, electronics, FMCG, and discrete manufacturing facilities.</p>
+                </div>
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">03</div>
+                    <h3 class="industry-title">Warehouses & Logistics</h3>
+                    <p class="industry-description">Inventory status boards, shipping schedules, safety alerts, and dock door displays for efficient warehouse operations and supply chain visibility.</p>
+                </div>
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">04</div>
+                    <h3 class="industry-title">Automotive Plants</h3>
+                    <p class="industry-description">Assembly line status displays, parts call systems, takt time monitoring, and quality gate indicators for lean automotive production environments.</p>
+                </div>
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">05</div>
+                    <h3 class="industry-title">Pharmaceutical Plants</h3>
+                    <p class="industry-description">Clean room compliant displays, batch tracking, GMP documentation status, and critical process parameter monitoring for pharma manufacturing.</p>
+                </div>
+                <div class="industry-card" data-aos="slide-up">
+                    <div class="industry-number">06</div>
+                    <h3 class="industry-title">Infrastructure Projects</h3>
+                    <p class="industry-description">Traffic management displays, public information systems, construction site signage, and metro/rail passenger information displays.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Why ledvibe</span>
+                <h2 class="section-title">Engineering Excellence You Can Trust</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item" data-aos="fade-right" data-delay="0">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="10" y="10" width="40" height="40" stroke="#00ff88" stroke-width="2"/>
+                            <path d="M20 30 L30 40 L40 20" stroke="#00ff88" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Custom Engineering</h3>
+                    <p class="feature-description">In-house design and engineering team with 15+ years of experience in industrial display systems. Every solution tailored to your exact requirements.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-right" data-delay="100">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="20" stroke="#00ff88" stroke-width="2"/>
+                            <circle cx="30" cy="30" r="5" fill="#00ff88"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Reliable Hardware</h3>
+                    <p class="feature-description">Premium-grade components with 50,000+ hour MTBF. Rigorous quality testing ensures flawless performance in harsh industrial environments.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-right" data-delay="200">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="15" y="15" width="30" height="30" stroke="#00ff88" stroke-width="2"/>
+                            <line x1="30" y1="15" x2="30" y2="45" stroke="#00ff88" stroke-width="2"/>
+                            <line x1="15" y1="30" x2="45" y2="30" stroke="#00ff88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">PLC Integration</h3>
+                    <p class="feature-description">Seamless connectivity with all major PLC brands (Siemens, Allen-Bradley, Mitsubishi, Delta). Native Modbus, Profinet, and OPC-UA support.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-right" data-delay="300">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <path d="M30 10 L30 30 L45 45" stroke="#00ff88" stroke-width="2" fill="none"/>
+                            <circle cx="30" cy="30" r="20" stroke="#00ff88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Energy Efficient</h3>
+                    <p class="feature-description">Advanced power management with automatic brightness control. Up to 40% lower energy consumption compared to conventional displays.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-right" data-delay="400">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="20" r="8" stroke="#00ff88" stroke-width="2"/>
+                            <circle cx="20" cy="40" r="8" stroke="#00ff88" stroke-width="2"/>
+                            <circle cx="40" cy="40" r="8" stroke="#00ff88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Long Life LEDs</h3>
+                    <p class="feature-description">Premium LED chips with 100,000+ hour lifespan. Minimal luminance degradation ensures consistent brightness for years of operation.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-right" data-delay="500">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="15" stroke="#00ff88" stroke-width="2"/>
+                            <path d="M30 20 L30 30 L38 34" stroke="#00ff88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">After Sales Support</h3>
+                    <p class="feature-description">Comprehensive warranty coverage with 24/7 technical support. On-site service network across India with guaranteed 48-hour response time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Work</span>
+                <h2 class="section-title">Recent Installations</h2>
+                <p class="section-description">Delivered excellence across 500+ installations nationwide</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Automotive Manufacturing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Assembly Line Monitoring System</h3>
+                        <p class="project-description">20 networked production displays for tier-1 automotive supplier</p>
+                        <span class="project-location">Pune, Maharashtra</span>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Pharmaceutical</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Clean Room Display Deployment</h3>
+                        <p class="project-description">GMP-compliant batch tracking displays for formulation plant</p>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Logistics</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Warehouse Management Display</h3>
+                        <p class="project-description">Real-time inventory and dock status displays for 200,000 sq ft facility</p>
+                        <span class="project-location">Bangalore, Karnataka</span>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Infrastructure</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Metro Station Information System</h3>
+                        <p class="project-description">Passenger information displays for 12 metro stations</p>
+                        <span class="project-location">Delhi NCR</span>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Food Processing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Production KPI Dashboard</h3>
+                        <p class="project-description">OEE monitoring system for FMCG packaging lines</p>
+                        <span class="project-location">Ahmedabad, Gujarat</span>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <div class="project-overlay">
+                                <span class="project-category">Commercial</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Corporate Office Video Wall</h3>
+                        <p class="project-description">6x3 seamless LED video wall for Fortune 500 headquarters lobby</p>
+                        <span class="project-location">Mumbai, Maharashtra</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content" data-aos="fade-right">
+                    <span class="section-label">About ledvibe</span>
+                    <h2 class="section-title">Pioneering Industrial Display Technology Since 2010</h2>
+                    <p class="about-text">
+                        ledvibe is a leading manufacturer of custom LED display solutions for industrial and commercial applications. Founded by a team of electronics engineers with deep expertise in automation and industrial control systems, we have grown to become a trusted name in specialized display technology.
+                    </p>
+                    <p class="about-text">
+                        Our state-of-the-art manufacturing facility in Pune operates under ISO 9001:2015 quality management standards, producing over 10,000 display units annually. With an in-house R&D team and advanced SMT assembly lines, we maintain complete control over product quality from component selection through final testing and calibration.
+                    </p>
+                    <p class="about-text">
+                        What sets us apart is our engineering-first approach. We don't just sell displays – we solve complex visibility and communication challenges in demanding industrial environments. Our technical team works closely with customers to understand their exact requirements, designing custom solutions that integrate seamlessly with existing automation infrastructure.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-box">
+                            <span class="highlight-number">15+</span>
+                            <span class="highlight-label">Years in Business</span>
+                        </div>
+                        <div class="highlight-box">
+                            <span class="highlight-number">500+</span>
+                            <span class="highlight-label">Installations</span>
+                        </div>
+                        <div class="highlight-box">
+                            <span class="highlight-number">ISO 9001</span>
+                            <span class="highlight-label">Certified</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="visual-grid">
+                        <div class="visual-item">
+                            <span class="visual-number">24/7</span>
+                            <span class="visual-label">Technical Support</span>
+                        </div>
+                        <div class="visual-item">
+                            <span class="visual-number">100%</span>
+                            <span class="visual-label">In-House Manufacturing</span>
+                        </div>
+                        <div class="visual-item">
+                            <span class="visual-number">Pan-India</span>
+                            <span class="visual-label">Service Network</span>
+                        </div>
+                        <div class="visual-item">
+                            <span class="visual-number">5 Year</span>
+                            <span class="visual-label">Warranty Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Let's Discuss Your Project</h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Head Office</h4>
+                            <p>Plot No. 45, MIDC Industrial Area,<br>Bhosari, Pune - 411026, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+91 20 2710 XXXX<br>+91 98765 43210 (Sales)</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>sales@ledvibe.in<br>support@ledvibe.in</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>24/7 Technical Support Available</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text" id="contactName" name="name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactPhone">Phone Number *</label>
+                                <input type="tel" id="contactPhone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <div class="logo-grid">
+                            <span class="led-dot active"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot active"></span>
+                            <span class="led-dot"></span>
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand-name">ledvibe</span>
+                                <span class="brand-suffix"></span>
+                        </div>
+                    </div>
+                    <p class="footer-about">Engineering excellence in custom LED display solutions for industrial and commercial applications.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#solutions">Solutions</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#markets">Markets</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Technical Support</a></li>
+                        <li><a href="#">Downloads</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ledvibe. All rights reserved.</p>
+                <div class="footer-certifications">
+                    <span>ISO 9001:2015 Certified</span>
+                    <span>Made in India</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div class="modal" id="quoteModal">
+        <div class="modal-overlay" onclick="closeQuoteModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeQuoteModal()">&times;</button>
+            <div class="modal-header">
+                <h2>Request a Quotation</h2>
+                <p>Fill in your requirements and our technical team will contact you within 24 hours</p>
+            </div>
+            <form class="quote-form" id="quoteForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quoteName">Full Name *</label>
+                        <input type="text" id="quoteName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteCompany">Company Name *</label>
+                        <input type="text" id="quoteCompany" name="company" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quoteShopName">Shop/Store Name (for display) *</label>
+                        <input type="text" id="quoteShopName" name="shopName" placeholder="e.g., ABC Retail, Electronics Store" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteProductName">Product Name to Display *</label>
+                        <input type="text" id="quoteProductName" name="productName" placeholder="e.g., New Collection, Summer Sale" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quotePhone">Phone Number *</label>
+                        <input type="tel" id="quotePhone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteEmail">Email Address *</label>
+                        <input type="email" id="quoteEmail" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="quoteProduct">Product Type *</label>
+                    <select id="quoteProduct" name="product" required>
+                        <option value="">Select Product</option>
+                        <option value="P10 LED Display Board">P10 LED Display Board</option>
+                        <option value="Production Status Display">Production Status Display</option>
+                        <option value="Token Display System">Token Display System</option>
+                        <option value="Outdoor LED Display">Outdoor LED Display</option>
+                        <option value="Industrial Information Board">Industrial Information Board</option>
+                        <option value="Custom LED Solutions">Custom LED Solutions</option>
+                        <option value="Other">Other (Please specify in message)</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quoteSize">Display Size (approx)</label>
+                        <input type="text" id="quoteSize" name="size" placeholder="e.g., 6ft x 4ft or 1920x1080 pixels">
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteLocation">Installation Location *</label>
+                        <input type="text" id="quoteLocation" name="location" placeholder="City, State" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="quoteMessage">Project Details / Special Requirements</label>
+                    <textarea id="quoteMessage" name="message" rows="4" placeholder="Please describe your application, environment, connectivity requirements, etc."></textarea>
+                </div>
+                <div class="form-notice">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="12" y1="16" x2="12" y2="12"/>
+                        <line x1="12" y1="8" x2="12.01" y2="8"/>
+                    </svg>
+                    <p>Your information will be used solely for quotation purposes and will not be shared with third parties.</p>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-content">
+            <svg viewBox="0 0 50 50" fill="none">
+                <circle cx="25" cy="25" r="20" stroke="#00ff88" stroke-width="2"/>
+                <path d="M15 25 L22 32 L35 18" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <h3>Request Submitted Successfully!</h3>
+            <p>Our team will contact you within 24 hours.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
